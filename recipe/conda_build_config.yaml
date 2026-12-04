@@ -1,7 +1,7 @@
 c_compiler:
   - clang  # [linux]
   - clang  # [osx]
-  - vs2022  # [win]
+  - vs  # [win]
 c_compiler_version:  # [unix]
   - 22  # [linux]
   - 22  # [osx]
@@ -11,7 +11,7 @@ c_stdlib:
   - vs                          # [win]
 cxx_compiler:
   - clangxx  # [linux]
-  - vs2022  # [win]
+  - vs  # [win]
   - clangxx  # [osx]
 cxx_compiler_version:  # [unix]
   - 22  # [linux]
