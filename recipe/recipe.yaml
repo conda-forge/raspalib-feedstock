@@ -3,7 +3,7 @@ schema_version: 1
 context:
   name: raspalib
   version: "3.1.0"
-  build: 0
+  build: 1
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/iRASPA/RASPA3/archive/v${{ version }}.tar.gz
-  sha256: d5a20254a3f90bddcff9661a0dc602e325e4b75d8cf4abd1990675daac660507
+  sha256: 217f32df307abd3ae522539ebfa3141feeaa0e86f7efa944152d1af209f21c29
 
 build:
   number: ${{ build }}
@@ -26,11 +26,11 @@ requirements:
     - ${{ stdlib('c') }}
     - ${{ compiler('cxx') }}
     - if: unix
-      then: clang-tools
+      then: clang-tools ${{ cxx_compiler_version }}.*
     - if: unix
-      then: llvm-tools
+      then: llvm-tools ${{ cxx_compiler_version }}.*
     - if: unix
-      then: lld
+      then: lld ${{ cxx_compiler_version }}.*
     - if: osx
       then: libcxx-devel
     - cmake
