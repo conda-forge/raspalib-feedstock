@@ -6,12 +6,12 @@ context:
   build: 1
 
 package:
-  name: ${{ name|lower }}
+  name: raspalib
   version: ${{ version }}
 
 source:
   url: https://github.com/iRASPA/RASPA3/archive/v${{ version }}.tar.gz
-  sha256: 217f32df307abd3ae522539ebfa3141feeaa0e86f7efa944152d1af209f21c29
+  sha256: 5e201c45b04497e709a6941af26b83a09e581b29a150e8b00b441d1081956647
 
 build:
   number: ${{ build }}
