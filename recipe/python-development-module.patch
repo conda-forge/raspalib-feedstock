@@ -1,0 +1,11 @@
+--- a/raspa/CMakeLists.txt	2026-12-05 19:55:19
++++ b/raspa/CMakeLists.txt	2026-12-05 19:55:19
+@@ -15,7 +15,7 @@
+       set(Python_ROOT_DIR "$ENV{PREFIX}")
+     endif()
+   endif()
+-  find_package(Python REQUIRED COMPONENTS Development)
++  find_package(Python REQUIRED COMPONENTS Development.Module)
+ elseif(ABI3)
+   find_package(Python REQUIRED COMPONENTS Interpreter Development.SABIModule)
+ else()

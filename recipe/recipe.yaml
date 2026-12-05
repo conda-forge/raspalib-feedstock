@@ -12,6 +12,9 @@ package:
 source:
   url: https://github.com/iRASPA/RASPA3/archive/v${{ version }}.tar.gz
   sha256: 5e201c45b04497e709a6941af26b83a09e581b29a150e8b00b441d1081956647
+  patches:
+    # Python 3.15 of conda-forge no longer brings libpython: only the headers are asked for. In the source after 3.1.0.
+    - python-development-module.patch
 
 build:
   number: ${{ build }}
